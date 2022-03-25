@@ -20,9 +20,9 @@ Because of the somewhat disorganized nature of development on these gamemodes th
 
 ### HLNA?
 
-Somewhere during the Halo RP server I picked up my stuff and left the community and ended up being absent for 90% of HLNA's development and the run of the server. During this time the script was heavily modified and left as something of a mess.
+Somewhere during the Halo RP server I picked up my stuff and left the community and ended up being absent for 90% of HLNA's development and the run of the server, during this time the script was heavily modified and ended up being something of a mess for when I did eventually get back.
 
-I don't feel like trying to unfuck that mess or dealing with publishing code written by someone who burnt every bridge he could on the way out so I'm opting not to include it.
+I don't feel like trying to unfuck it or dealing with publishing code written by someone who burnt every bridge he could on the way out so I'm opting not to include it.
 
 ---
 
