@@ -3,11 +3,9 @@ If you're looking for proper documentation you're not going to find it here. The
 ## What is this?
 This is the public release of several of [TacoNBanana](https://www.taconbanana.com/)'s roleplaying scripts that are no longer in active use or development.
 
-## Why is this?
-To keep a long story short I'm no longer interested in developing for TnB for a number of reasons and would rather see my older work be open sourced than having it sit in limbo for eternity.
+To keep a long story short I'm no longer interested in developing for TnB for a number of reasons and would rather see my older work be open sourced than to have it sit in limbo for eternity.
 
-## Is this a leak?
-No, this release has been done with permission of the community owner.
+This release was done with permission of the community owner and is 90% my own code as I was the sole active developer for the majority of my time there.
 
 ## Contributing
 This repository is a snapshot and not under active development. Pull requests will not be looked at and any bugs present are yours to fix.
