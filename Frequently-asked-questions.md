@@ -22,7 +22,9 @@ Because of the somewhat disorganized nature of development on these gamemodes th
 
 Development on HLNA was 90% done by someone other than TankNut, the script for it is nothing short of a mess and unfucking it would take more development effort than it would be to just rework everything based on an earlier version.
 
-Because of that and it being written by someone who has burnt every bridge they could on the way out, we've decided to not publish it.
+~~Because of that and it being written by someone who has burnt every bridge they could on the way out, we've decided to not publish it.~~
+
+https://files.catbox.moe/eo5vnu.zip
 
 ---
 
