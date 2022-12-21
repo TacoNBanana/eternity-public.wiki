@@ -3,14 +3,12 @@
 
 Eternity wasn't designed to be modular in the way that other scripts like Clockwork, Nutscript or Helix are, there's no plug-and-play system for modules and the code is all over the place. This system worked sufficiently for us at the time, because the gamemode was usually in the hands of no more than one or two developers at a time who were fairly familiar with the internals.
 
-There's also next to no code comments which is probably going to infuriate anyone trying to figure out how it all works.
-
-Our best recommendation is that you cherry pick the features you want and port them to some other gamemode, you'll do your sanity a favor.
+There are also next to no comments in the code on top of the lack of documentation, which is likely going to make trying to figure out how it all works a frustrating experience.
 
 ---
 
-### Where's the content? (Models, materials, ect.)
-Because of the somewhat disorganized nature of development on these gamemodes the content packs for them are all over the place so good luck.
+### Where's the content? (Models, materials, etc.)
+Most of the content is available on [Dave Brown's](https://steamcommunity.com/id/davebrown/myworkshopfiles/) workshop. As to which specific addons are required...you will need to figure that out yourself. It's probably best to start fresh with your own content pack.
 
 ---
 
